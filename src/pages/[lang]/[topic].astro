@@ -35,7 +35,9 @@ const structuredData = venue ? [{
   description: content.description,
   url: `${siteConfig.domain}${path}`,
   image: `${siteConfig.domain}${venue.image}`,
-  hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(venue.mapQuery)}`,
+  hasMap: topic === 'wat-chan'
+    ? 'https://maps.app.goo.gl/wbkuVTdEwp3tzwwR6'
+    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(venue.mapQuery)}`,
   address: { '@type': 'PostalAddress', streetAddress: venue.address, addressLocality: 'Vientiane', addressCountry: 'LA' },
 }] : undefined;
 ---
