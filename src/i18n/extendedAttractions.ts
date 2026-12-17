@@ -9,7 +9,7 @@ import { PHOTO_SUBJECTS } from './photoSubjects';
  * the Commons photograph to the named venue.
  */
 type Entry = {
-  slug: string; en: string; lo: string; zh: string; address: string;
+  slug: string; en: string; lo: string; zh: string; address: string; mapQuery?: string;
   kind: 'temple' | 'monument' | 'museum' | 'market' | 'public' | 'transport';
   enFact: string; loFact: string; zhFact: string;
   image?: string; source?: string; photoCredit?: string;
@@ -32,7 +32,7 @@ const entries: Entry[] = [
    enFact:'An ornate neighborhood Buddhist temple where a colorful gateway and sculpted surfaces reveal the craftsmanship of Vientiane religious architecture.',loFact:'ວັດອິນແປງເປັນວັດຢູ່ໃຈກາງເມືອງ ມີຊຸ້ມປະຕູ ແລະ ລວດລາຍປະດັບງາມ.',zhFact:'因彭寺位于老城区，以色彩鲜明的寺门和雕塑装饰吸引行人，适合观察万象寺庙工艺。',image:'Vientiane-Wat Inpeng-04-gje.jpg'},
   {slug:'wat-haysok',en:'Wat Haysok',lo:'ວັດໄຮໂສກ',zh:'海索寺',address:'Hengboun Road, Vientiane, Laos',kind:'temple',
    enFact:'This active Buddhist temple stands among the lanes of central Vientiane, offering a quieter courtyard contrast to the nearby commercial streets.',loFact:'ວັດໄຮໂສກຕັ້ງຢູ່ໃນຍ່ານເກົ່າວຽງຈັນ ເປັນວັດທີ່ຍັງໃຊ້ປະກອບພິທີທາງສາສະໜາ.',zhFact:'海索寺位于万象市中心街巷中，是仍在使用的佛教寺院，安静的庭院与周围商业街形成对比。',image:'Vientiane - Wat Haysoke - 0001.jpg'},
-  {slug:'wat-chan',en:'Wat Chan',lo:'ວັດຈັນ',zh:'占寺（Wat Chan）',address:'Fa Ngum Road, Vientiane, Laos',kind:'temple',
+  {slug:'wat-chan',mapQuery:'17.96414,102.60309',en:'Wat Chan',lo:'ວັດຈັນ',zh:'占寺（Wat Chan）',address:'Fa Ngum Road, Vientiane, Laos',kind:'temple',
    enFact:'A riverside-area Buddhist temple near the old trading streets; combine a respectful courtyard visit with a walk toward the Mekong.',loFact:'ວັດຈັນຢູ່ໃກ້ແຄມຂອງ ແລະ ຍ່ານຄ້າຂາຍເກົ່າ ເໝາະກັບການຍ່າງຊົມເມືອງ.',zhFact:'占寺靠近湄公河和传统商业街区，可将寺院庭院参观与河滨散步安排在同一段路线。',image:'Vientiane - Wat Chan - 0001.jpg'},
   {slug:'wat-xieng-nyeun',en:'Wat Xieng Nyeun',lo:'ວັດຊຽງຍືນ',zh:'香云寺（Wat Xieng Nyeun）',address:'Fa Ngum Road area, Vientiane, Laos',kind:'temple',
    enFact:'One of the smaller temples of the old riverfront neighborhood, showing how Buddhist community life continues beside the tourism district.',loFact:'ວັດຊຽງຍືນເປັນວັດໃນຍ່ານແຄມຂອງເກົ່າ ເຊື່ອມຊີວິດຊຸມຊົນກັບພຸດທະສາສະໜາ.',zhFact:'香云寺是老河滨街区的小型佛教寺院，反映旅游区旁仍在延续的社区宗教生活。',image:'external-photo.jpg',photoCredit:'https://www.trip.com/moments/detail/vientiane-749-119911031/'},
@@ -86,7 +86,7 @@ const localized = {
 
 const picture = (e: Entry) => e.image ? (e.image.startsWith('existing:') ? `/gallery/${e.image.slice(9)}` : `/gallery/attraction-${e.slug}.jpg`) : '';
 export const EXTRA_VENUES = Object.fromEntries(entries.map(e => [e.slug, {
-  mapQuery: `${e.en} ${e.address}`, address:e.address,
+  mapQuery: e.mapQuery ?? `${e.en} ${e.address}`, address:e.address,
   type:localized.en[e.kind],visit:'20–60 minutes; adjust to conditions',
   hours:'Confirm the current opening schedule with the venue; outdoor public areas may have different access rules.',
   fee:'Check any current admission at the entrance; no unverified fee is quoted.',
