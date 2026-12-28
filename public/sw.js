@@ -1,5 +1,5 @@
 // Chao Anouvong Park — minimal offline-first service worker
-const CACHE = 'chaoanouvongpark-v1';
+const CACHE = 'chaoanouvongpark-v2';
 const CORE = ['/lo/', '/en/', '/zh/', '/site.webmanifest'];
 
 self.addEventListener('install', (event) => {
@@ -26,7 +26,7 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return; // never cache cross-origin (Open-Meteo etc.)
+  if (url.origin !== self.location.origin) return;
 
   if (req.mode === 'navigate') {
     event.respondWith(
