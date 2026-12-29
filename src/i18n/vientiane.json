@@ -1,0 +1,386 @@
+{
+  "en": {
+    "title": "Vientiane route map | Five trips from Chao Anouvong Park",
+    "desc": "Choose a Vientiane temple walk, Mekong sunset, family outing or a day in the forest or salt villages. Compare travel times and return plans.",
+    "intro": "With one day, walk A before lunch and return for C in softer light. Pick D for short stops with children. B heads east and E north, each a separate day with a driver. Times include room for breaks and are planning estimates from the park.",
+    "routes": [
+      {
+        "name": "Heritage · 2–3 h",
+        "stops": [
+          [
+            "Presidential Palace",
+            "Walk 5–10 min east. Spend 10 min on the public pavement spotting the roofline. No palace entry planned."
+          ],
+          [
+            "Wat Si Saket",
+            "Allow 5–10 min to reach the gate. Take 45–60 min to follow the rows of niches along the cloister. Check tickets before entering."
+          ],
+          [
+            "Ho Phra Keo",
+            "Cross at a safe point opposite the temple, allowing 5–10 min. Check the separate ticket and spend 30–45 min comparing bronze figures."
+          ]
+        ],
+        "tip": "Start around 08:00. Tourism Laos lists a noon break at Si Saket until 13:00 and public holiday closures. Check both gates before buying tickets. Cover knees and shoulders."
+      },
+      {
+        "name": "Forest cascades · 9–11 h",
+        "stops": [
+          [
+            "Ban Hat Khai",
+            "Leave at dawn by car via Route 13 South. Budget 2–3 h to the village and 30 min to meet your guide and settle park fees."
+          ],
+          [
+            "Pha Xay",
+            "Allow 30–60 min by local vehicle and foot if the access road is usable. Give the forested gorge 20–30 min from the designated lookout."
+          ],
+          [
+            "Tad Xay",
+            "Follow the guide upstream, budgeting 20–40 min for the trail and bridge. Watch water spread over the rock steps for 40–60 min from dry ground."
+          ]
+        ],
+        "tip": "Confirm both paths, guide, fees and vehicle before leaving Vientiane. Allow 3–4 h back via the village. If rain cuts the trail or bridge, turn back without fording."
+      },
+      {
+        "name": "Mekong light · 1½–2 h",
+        "stops": [
+          [
+            "Wat Chan",
+            "Walk west along Fa Ngum Road for 10–20 min before dusk. Give the temple frontage 15 min. Stay outside during prayers."
+          ],
+          [
+            "Mekong promenade",
+            "Allow 5–10 min to cross to the upper walk. Follow it east for 25–35 min as the light changes. Skip any closed sections and exposed sandbars."
+          ],
+          [
+            "Riverside night market",
+            "Turn inland toward the stalls, 5–10 min on foot. Allow 25–40 min to browse if traders have set up. Keep small kip notes handy."
+          ]
+        ],
+        "tip": "No booking needed for the public walk. Park access and market hours differ. If stalls are absent, finish at the park on the lit street side."
+      },
+      {
+        "name": "Family shape hunt · 2–3 h",
+        "stops": [
+          [
+            "Patuxai",
+            "Take a morning tuk-tuk for 10–20 min. Count arches from the plaza for 20–30 min and skip the tower stairs."
+          ],
+          [
+            "Pha That Luang",
+            "Ride northeast for 10–20 min. Trace the golden outline in a sketchbook for 25–40 min from the square. Ask about admission before entering the enclosure."
+          ],
+          [
+            "Wat That Luang Tai",
+            "Walk south for 5–10 min. If the grounds welcome visitors, spend 15–25 min comparing the long reclining Buddha with the tall stupa."
+          ]
+        ],
+        "tip": "Agree the fare and pickup side first. Allow 20–35 min back to the park. During festivals or strong sun, shorten the square stop and arrange a shaded pickup."
+      },
+      {
+        "name": "Salt country · 7–9 h",
+        "stops": [
+          [
+            "Tha Ngon",
+            "Drive north on Route 10 in the morning, allowing 45–75 min. Pause for 20–30 min by the Nam Ngum at a riverside café. Budget for a drink."
+          ],
+          [
+            "Ban Keun",
+            "Continue by car for 30–50 min. Allow 30–45 min to learn about salt making with a willing host. Ask the fee and get permission for photos."
+          ],
+          [
+            "Nam Ngum reservoir",
+            "Drive 60–90 min toward the lake. Allow 60–90 min for lunch and island views from an accessible lakeside restaurant. No boat or dam access required."
+          ]
+        ],
+        "tip": "Book a return car with waiting time and confirm a host before departure. If unavailable, skip the workshop. Leave 2–3 h to get back to Vientiane in daylight."
+      }
+    ],
+    "faq": [
+      [
+        "Do I need to cross the Mekong?",
+        "All five routes stay in Laos. Stay on the upper promenade. A trip to Thailand requires separate planning through an official border checkpoint with the required travel documents."
+      ],
+      [
+        "Only an hour before sunset?",
+        "Skip the stalls and walk the open stretch of C nearest the statue. Turn back while the path is still easy to see."
+      ],
+      [
+        "Can we use a stroller?",
+        "On D stay at plaza level. Expect kerbs and arrange a ride between monuments. Carry water and stop before the midday heat."
+      ],
+      [
+        "What if the waterfall trail closes?",
+        "Switch to A after checking the gates. Save your pickup point, driver number, insurance and passport copies offline before leaving town."
+      ]
+    ],
+    "labels": [
+      "North up · Routes from the park · Schematic only",
+      "Mekong",
+      "Park",
+      "Questions",
+      "City transport & hours",
+      "National park",
+      "Lake & salt villages",
+      "Weather",
+      "Wat Chan map",
+      "Park planner",
+      "Travel advice"
+    ]
+  },
+  "zh": {
+    "title": "万象旅行地图｜从昭阿奴翁公园出发的五条路线",
+    "desc": "用万象五线地图选寺院晨游、湄公河日落、亲子寻宝、森林瀑布或盐村湖景，先看接驳和返程再出发。",
+    "intro": "只有一天，午前走 A，光线转柔再回河边走 C。带孩子想少走路就选 D。B 向东，E 向北，分别留一整天包车。以下从公园起算，均为含休息余量的建议时间。",
+    "routes": [
+      {
+        "name": "人文晨游 · 2–3 小时",
+        "stops": [
+          [
+            "总统府",
+            "向东步行 5–10 分钟，在公共人行道看屋顶轮廓，留 10 分钟，不安排入内。"
+          ],
+          [
+            "西萨格寺",
+            "留 5–10 分钟走到寺门，先看售票告示，再用 45–60 分钟沿回廊找层层佛龛。"
+          ],
+          [
+            "玉佛寺",
+            "在寺对面找安全过街点，留 5–10 分钟。另核门票，用 30–45 分钟比较铜佛造型。"
+          ]
+        ],
+        "tip": "建议 8 点出发。老挝旅游部门列明西萨格寺 12–13 点午休、公共假日关闭。先核两处门口告示再买票，衣着遮肩过膝。"
+      },
+      {
+        "name": "生态瀑布 · 9–11 小时",
+        "stops": [
+          [
+            "哈凯村（Ban Hat Khai）",
+            "清晨乘车走 13 号南线，预留 2–3 小时到村，再留 30 分钟会合向导、核清公园费用。"
+          ],
+          [
+            "帕赛（Pha Xay）",
+            "道路允许时换当地车再步行，留 30–60 分钟。只从指定观景处看林木覆盖的峡谷，停 20–30 分钟。"
+          ],
+          [
+            "塔赛瀑布（Tad Xay）",
+            "跟向导往上游，步道和过桥留 20–40 分钟。在干燥处看水流沿阶状岩面铺开，留 40–60 分钟。"
+          ]
+        ],
+        "tip": "出城前确认两段步道、向导、费用和车辆。经原村返城留 3–4 小时。大雨断路或封桥就掉头，别涉水。"
+      },
+      {
+        "name": "湄公河暮色 · 1.5–2 小时",
+        "stops": [
+          [
+            "占寺（Wat Chan）",
+            "黄昏前沿法昂路向西走 10–20 分钟，留 15 分钟欣赏寺门。遇诵经就在外面停步。"
+          ],
+          [
+            "湄公河滨步道",
+            "留 5–10 分钟过街到堤顶，向东慢走 25–35 分钟看水面变色。避开封闭路段，不下沙洲。"
+          ],
+          [
+            "河滨夜市",
+            "往城内一侧走 5–10 分钟找摊档。如已出摊，留 25–40 分钟逛街，备小额基普。"
+          ]
+        ],
+        "tip": "公共步道无需预约。公园通行与夜市出摊各有安排。没开市就在公园靠街、有照明的一侧结束。"
+      },
+      {
+        "name": "亲子找图形 · 2–3 小时",
+        "stops": [
+          [
+            "凯旋门",
+            "清早坐嘟嘟车 10–20 分钟到广场，用 20–30 分钟数拱门，省去登塔台阶。"
+          ],
+          [
+            "塔銮",
+            "向东北乘车 10–20 分钟。在广场用 25–40 分钟画下金塔轮廓，进围廊前先问门票。"
+          ],
+          [
+            "塔銮南寺",
+            "向南步行 5–10 分钟。如寺院接待访客，留 15–25 分钟比较横卧的佛像和高耸的塔。"
+          ]
+        ],
+        "tip": "上车前谈好车费与接人方位，返公园留 20–35 分钟。遇节庆人潮或烈日就缩短广场停留，约在阴凉处接人。"
+      },
+      {
+        "name": "乡野盐村 · 7–9 小时",
+        "stops": [
+          [
+            "塔岸（Tha Ngon）",
+            "早上沿 10 号公路北上，预留 45–75 分钟。找南俄河边的咖啡店歇 20–30 分钟，另计饮品费。"
+          ],
+          [
+            "根村（Ban Keun）",
+            "继续乘车 30–50 分钟。若有接待，留 30–45 分钟听当地人讲制盐，先问费用和拍照许可。"
+          ],
+          [
+            "南俄湖",
+            "再乘车 60–90 分钟到湖区，找接待客人的湖畔餐厅，用 60–90 分钟午餐看岛。无需乘船或进入坝区。"
+          ]
+        ],
+        "tip": "预订含等候的往返车，出发前联系接待者。无人接待就跳过作坊，留 2–3 小时趁天亮返万象。"
+      }
+    ],
+    "faq": [
+      [
+        "需要渡湄公河吗？",
+        "五线均在老挝境内，沿堤顶走即可。若另去泰国，须另查所需证件并从正式口岸办理出入境。"
+      ],
+      [
+        "日落前只剩一小时？",
+        "舍去夜市，只走 C 线靠近雕像且开放的步道，趁看得清路时折返。"
+      ],
+      [
+        "婴儿车走哪线？",
+        "选 D 线广场层，留意路缘高差，两处地标间坐车。带水，午热前收队。"
+      ],
+      [
+        "瀑布步道关闭怎么办？",
+        "先核寺门再改走 A 线。出城前离线保存接车点、司机电话、保险和护照副本。"
+      ]
+    ],
+    "labels": [
+      "上北 · 公园出发 · 示意图不按比例",
+      "湄公河",
+      "公园",
+      "常见问题",
+      "市内交通与开放时段",
+      "国家公园",
+      "湖区与盐村",
+      "天气",
+      "占寺定位",
+      "公园游览指南",
+      "出行提示"
+    ]
+  },
+  "lo": {
+    "title": "ແຜນທີ່ທ່ຽວວຽງຈັນ ແລະ 5 ເສັ້ນທາງຈາກສວນເຈົ້າອະນຸວົງ",
+    "desc": "ເລືອກທ່ຽວວັດ, ຊົມຕາເວັນຕົກແຄມຂອງ, ພາລູກທ່ຽວ ຫຼື ໄປນ້ຳຕົກແລະບ້ານເກືອ. ທຽບເວລາໄປກັບກ່ອນອອກເດີນທາງ.",
+    "intro": "ຖ້າມີມື້ດຽວ ໃຫ້ຍ່າງສາຍ A ກ່ອນທ່ຽງ ແລ້ວກັບມາແຄມຂອງຕອນແລງຕາມສາຍ C. ຖ້າພາເດັກໄປໃຫ້ເລືອກ D. ສາຍ B ໄປຕາເວັນອອກ ແລະ E ໄປເໜືອ ຄວນເຊົ່າລົດພ້ອມຄົນຂັບແຍກກັນສາຍລະມື້. ເວລາຄາດຄະເນນັບຈາກສວນ ລວມເວລາພັກ.",
+    "routes": [
+      {
+        "name": "ມໍລະດົກ · 2–3 ຊົ່ວໂມງ",
+        "stops": [
+          [
+            "ຫໍຄຳ",
+            "ຍ່າງໄປຕາເວັນອອກ 5–10 ນາທີ. ເບິ່ງແນວຫຼັງຄາຈາກທາງຍ່າງສາທາລະນະ 10 ນາທີ ໂດຍບໍ່ເຂົ້າຂ້າງໃນ."
+          ],
+          [
+            "ວັດສີສະເກດ",
+            "ຍ່າງໄປປະຕູ 5–10 ນາທີ. ກວດລາຄາປີ້ກ່ອນເຂົ້າ ແລ້ວໃຊ້ 45–60 ນາທີຊົມຊ່ອງພະຕາມຝາລະບຽງ."
+          ],
+          [
+            "ຫໍພະແກ້ວ",
+            "ຂ້າມທາງຢູ່ຈຸດປອດໄພກົງຂ້າມວັດ ເຜື່ອ 5–10 ນາທີ. ຖາມຄ່າປີ້ແຍກ ແລ້ວຊົມພະພຸດທະຮູບທອງສຳລິດ 30–45 ນາທີ."
+          ]
+        ],
+        "tip": "ເລີ່ມປະມານ 08:00. ຕາມຂໍ້ມູນທ່ອງທ່ຽວລາວ ວັດສີສະເກດພັກ 12:00–13:00 ແລະ ປິດວັນພັກລັດ. ກວດປ້າຍທັງສອງບ່ອນກ່ອນຊື້ປີ້ ແລະ ນຸ່ງປິດບ່າແລະຫົວເຂົ່າ."
+      },
+      {
+        "name": "ປ່າແລະນ້ຳຕົກ · 9–11 ຊົ່ວໂມງ",
+        "stops": [
+          [
+            "ບ້ານຫາດໄຄ້",
+            "ອອກແຕ່ເຊົ້າດ້ວຍລົດຕາມທາງເລກ 13 ໃຕ້ ເຜື່ອ 2–3 ຊົ່ວໂມງເຖິງບ້ານ ແລະ 30 ນາທີພົບຜູ້ນຳທ່ຽວແລະຕົກລົງຄ່າເຂົ້າອຸທະຍານ."
+          ],
+          [
+            "ຜາໄຊ",
+            "ຖ້າທາງໄປໄດ້ ໃຫ້ເຜື່ອ 30–60 ນາທີສຳລັບລົດທ້ອງຖິ່ນແລະຍ່າງ. ຊົມຮ່ອມຜາທີ່ມີປ່າປົກຄຸມຈາກຈຸດຊົມວິວທີ່ກຳນົດ 20–30 ນາທີ."
+          ],
+          [
+            "ຕາດໄຊ",
+            "ຕາມຜູ້ນຳທ່ຽວຂຶ້ນໄປທາງຕົ້ນນ້ຳ ເຜື່ອ 20–40 ນາທີສຳລັບທາງຍ່າງແລະຂົວ. ຢືນຊົມສາຍນ້ຳໄຫຼລົງຂັ້ນຫີນຈາກບ່ອນແຫ້ງ 40–60 ນາທີ."
+          ]
+        ],
+        "tip": "ກ່ອນອອກຈາກວຽງຈັນ ຢືນຢັນທາງທັງສອງຈຸດ ຜູ້ນຳທ່ຽວ ຄ່າບໍລິການ ແລະ ລົດ. ເຜື່ອ 3–4 ຊົ່ວໂມງກັບຜ່ານບ້ານ. ຖ້າຝົນເຮັດໃຫ້ທາງຂາດຫຼືປິດຂົວ ໃຫ້ກັບຄືນ ຢ່າລຸຍນ້ຳ."
+      },
+      {
+        "name": "ແສງແລງແຄມຂອງ · 1½–2 ຊົ່ວໂມງ",
+        "stops": [
+          [
+            "ວັດຈັນ",
+            "ກ່ອນຄ່ຳຍ່າງຕາມຖະໜົນຟ້າງຸ່ມໄປທາງຕາເວັນຕົກ 10–20 ນາທີ. ຊົມໜ້າວັດ 15 ນາທີ ຖ້າກຳລັງສູດມົນໃຫ້ຢູ່ດ້ານນອກ."
+          ],
+          [
+            "ທາງຍ່າງແຄມຂອງ",
+            "ເຜື່ອ 5–10 ນາທີຂ້າມທາງໄປເທິງຄູກັນນ້ຳ. ຍ່າງໄປຕາເວັນອອກ 25–35 ນາທີຊົມແສງສະທ້ອນນ້ຳ. ຫຼີກທາງທີ່ປິດ ແລະ ຢ່າລົງຫາດຊາຍ."
+          ],
+          [
+            "ຕະຫຼາດກາງຄືນແຄມຂອງ",
+            "ຍ່າງເຂົ້າຫາຮ້ານຄ້າຝັ່ງເມືອງ 5–10 ນາທີ. ຖ້າມີຮ້ານເປີດ ໃຫ້ເຜື່ອ 25–40 ນາທີ ແລະ ກຽມເງິນກີບໃບນ້ອຍ."
+          ]
+        ],
+        "tip": "ທາງຍ່າງສາທາລະນະບໍ່ຕ້ອງຈອງ. ສວນແລະຕະຫຼາດເປີດຕ່າງເວລາ. ຖ້າບໍ່ມີຮ້ານ ໃຫ້ຈົບທີ່ສວນຝັ່ງຖະໜົນທີ່ມີໄຟ."
+      },
+      {
+        "name": "ພາລູກຊອກຫາຮູບຊົງ · 2–3 ຊົ່ວໂມງ",
+        "stops": [
+          [
+            "ປະຕູໄຊ",
+            "ຕອນເຊົ້ານັ່ງຕຸກໆ 10–20 ນາທີ. ຊວນລູກນັບຊ່ອງປະຕູຈາກລານ 20–30 ນາທີ ໂດຍບໍ່ຂຶ້ນຂັ້ນໄດ."
+          ],
+          [
+            "ພະທາດຫຼວງ",
+            "ນັ່ງລົດໄປທາງຕາເວັນອອກສຽງເໜືອ 10–20 ນາທີ. ແຕ້ມຮູບທາດສີທອງຈາກລານ 25–40 ນາທີ. ຖາມຄ່າປີ້ກ່ອນເຂົ້າໃນ."
+          ],
+          [
+            "ວັດທາດຫຼວງໃຕ້",
+            "ຍ່າງລົງໃຕ້ 5–10 ນາທີ. ຖ້າວັດຮັບແຂກ ໃຫ້ໃຊ້ 15–25 ນາທີປຽບທຽບພະນອນອົງຍາວກັບທາດສູງ."
+          ]
+        ],
+        "tip": "ຕົກລົງຄ່າລົດແລະຈຸດຮັບກ່ອນຂຶ້ນ. ເຜື່ອ 20–35 ນາທີກັບສວນ. ຊ່ວງບຸນຫຼືແດດແຮງ ໃຫ້ຫຼຸດເວລາຢູ່ລານ ແລະ ນັດຮັບໃນຮົ່ມ."
+      },
+      {
+        "name": "ຊົນນະບົດແລະບ້ານເກືອ · 7–9 ຊົ່ວໂມງ",
+        "stops": [
+          [
+            "ທ່າງ່ອນ",
+            "ຕອນເຊົ້າຂີ່ລົດຂຶ້ນເໜືອຕາມທາງເລກ 10 ເຜື່ອ 45–75 ນາທີ. ພັກຢູ່ຮ້ານກາເຟແຄມນ້ຳງື່ມ 20–30 ນາທີ ກຽມຄ່າເຄື່ອງດື່ມ."
+          ],
+          [
+            "ບ້ານເກິນ",
+            "ນັ່ງລົດຕໍ່ 30–50 ນາທີ. ຖ້າເຈົ້າບ້ານສະດວກ ໃຫ້ໃຊ້ 30–45 ນາທີຮຽນຮູ້ການເຮັດເກືອ. ຖາມຄ່າບໍລິການແລະຂໍອະນຸຍາດຖ່າຍຮູບ."
+          ],
+          [
+            "ອ່າງນ້ຳງື່ມ",
+            "ນັ່ງລົດຕໍ່ 60–90 ນາທີ. ພັກກິນເຂົ້າທ່ຽງແລະຊົມເກາະຈາກຮ້ານອາຫານທີ່ເປີດແຄມອ່າງ 60–90 ນາທີ. ບໍ່ຈຳເປັນຂຶ້ນເຮືອຫຼືເຂົ້າເຂດເຂື່ອນ."
+          ]
+        ],
+        "tip": "ຈອງລົດໄປກັບລວມເວລາລໍຖ້າ ແລະ ຕິດຕໍ່ເຈົ້າບ້ານກ່ອນ. ຖ້າບໍ່ສະດວກກໍຂ້າມຈຸດເຮັດເກືອ. ເຜື່ອ 2–3 ຊົ່ວໂມງກັບວຽງຈັນກ່ອນຄ່ຳ."
+      }
+    ],
+    "faq": [
+      [
+        "ຕ້ອງຂ້າມຂອງບໍ?",
+        "ທັງຫ້າສາຍຢູ່ຝັ່ງລາວ. ຍ່າງເທິງຄູກັນນ້ຳ. ຖ້າຈະໄປໄທ ຕ້ອງກຽມເອກະສານແລະຜ່ານດ່ານທາງການແຍກຕ່າງຫາກ."
+      ],
+      [
+        "ກ່ອນຕາເວັນຕົກມີພຽງໜຶ່ງຊົ່ວໂມງເດ?",
+        "ຂ້າມຕະຫຼາດ ຍ່າງສະເພາະຊ່ວງ C ທີ່ເປີດໃກ້ຮູບປັ້ນ ແລ້ວກັບກ່ອນມືດ."
+      ],
+      [
+        "ພາລົດເຂັນເດັກໄປໄດ້ບໍ?",
+        "ເລືອກລານສາຍ D ລະວັງຂອບທາງ ແລະ ນັ່ງລົດລະຫວ່າງສອງຈຸດ. ເອົານ້ຳດື່ມໄປ ແລະ ກັບກ່ອນແດດທ່ຽງ."
+      ],
+      [
+        "ຖ້າທາງໄປຕາດປິດເດ?",
+        "ກວດເວລາເປີດວັດແລ້ວປ່ຽນໄປສາຍ A. ກ່ອນອອກເມືອງ ເກັບຈຸດນັດ ເບີຄົນຂັບ ປະກັນໄພ ແລະ ສຳເນົາໜັງສືຜ່ານແດນໄວ້ເບິ່ງແບບອອບລາຍ."
+      ]
+    ],
+    "labels": [
+      "ທິດເໜືອຢູ່ເທິງ · ເລີ່ມຈາກສວນ · ແຜນວາດບໍ່ຕາມມາດຕາສ່ວນ",
+      "ແມ່ນ້ຳຂອງ",
+      "ສວນ",
+      "ຄຳຖາມ",
+      "ການເດີນທາງໃນເມືອງແລະເວລາເປີດ",
+      "ອຸທະຍານ",
+      "ອ່າງນ້ຳແລະບ້ານເກືອ",
+      "ອາກາດ",
+      "ແຜນທີ່ວັດຈັນ",
+      "ຄູ່ມືທ່ຽວສວນ",
+      "ຄຳແນະນຳການເດີນທາງ"
+    ]
+  }
+}

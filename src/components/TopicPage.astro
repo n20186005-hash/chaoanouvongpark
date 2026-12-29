@@ -56,6 +56,7 @@ const faqLd = {
     <h1 class="mt-3 font-display font-semibold text-3xl md:text-5xl text-teak">{content.title}</h1>
     {isNewGuide && <p class="mt-3 text-gold font-semibold">{labels.subtitle}</p>}
     <p class="mt-4 text-lg text-ink/80 leading-relaxed">{content.intro}</p>
+    {slug === 'visit-planner' && <a class="inline-block mt-4 font-semibold underline" href={`/${lang}/vientiane-route-map/`}>{lang === 'lo' ? 'ແຜນທີ່ທ່ຽວວຽງຈັນ 5 ເສັ້ນທາງ' : lang === 'zh' ? '万象五条路线地图' : 'Vientiane map · five routes'}</a>}
     {slug === 'night-market' && <img src="/gallery/nearby-night-market.jpg" alt="Vientiane Night Market, Mekong riverfront, Laos" loading="lazy" class="mt-7 rounded-xl w-full max-h-96 object-cover" />}
 
     {isNewGuide && (

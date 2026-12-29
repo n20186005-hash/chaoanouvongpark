@@ -1,0 +1,105 @@
+---
+import { languagesList, htmlLang, type Lang } from '../../i18n/ui';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import copy from '../../i18n/vientiane.json';
+import Footer from '../../components/Footer.astro';
+import { siteConfig } from '../../config';
+import lo from '../../i18n/lo.json';
+import en from '../../i18n/en.json';
+import zh from '../../i18n/zh.json';
+
+export function getStaticPaths() {
+  return languagesList.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params as { lang: Lang };
+const messages = { lo, en, zh }[lang];
+const path = `/${lang}/vientiane-route-map/`;
+const alternates = languagesList.map((l) => ({ hreflang: htmlLang[l], href: `${siteConfig.domain}/${l}/vientiane-route-map/` }))
+  .concat([{ hreflang: 'x-default', href: `${siteConfig.domain}/lo/vientiane-route-map/` }]);
+const page = copy[lang];
+const t = page.labels;
+const routes = [
+  ['A','#9d401c','presidential-palace','wat-si-saket','ho-phra-keo'],
+  ['B','#22683f'],
+  ['C','#135b8a','wat-chan','mekong-riverside-promenade','night-market'],
+  ['D','#743f85','patuxai','pha-that-luang','wat-that-luang-tai'],
+  ['E','#795607'],
+];
+const points = [
+  [[208,270],[239,239],[265,277]],
+  [[331,205],[310,136],[353,95]],
+  [[47,247],[68,286],[111,304]],
+  [[194,182],[244,108],[250,154]],
+  [[121,184],[106,118],[133,54]],
+];
+const structuredData = [
+  {'@context':'https://schema.org','@type':'Article',headline:page.title,description:page.desc,url:siteConfig.domain+path,inLanguage:htmlLang[lang]},
+  {'@context':'https://schema.org','@type':'FAQPage',mainEntity:page.faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))},
+];
+---
+<BaseLayout lang={lang} title={page.title} description={page.desc} messages={messages} path={path} alternates={alternates} structuredData={structuredData}>
+  <Header lang={lang} messages={messages} topic="vientiane-route-map" />
+  <main class="mx-auto max-w-4xl px-5 pt-28 pb-16">
+    <a href={`/${lang}/visit-planner/`}>← {t[9]}</a>
+    <h1 class="font-display mt-5 text-3xl md:text-5xl font-bold">{page.title}</h1>
+    <p>{page.intro}</p>
+    <div class="grid items-center gap-5 my-6 sm:grid-cols-2">
+      <figure>
+        <svg viewBox="0 0 390 390" width="390" height="390" role="img" aria-label={t[0]} class="w-full h-auto">
+          <rect width="390" height="390" fill="#f6efdc" rx="22" />
+          <path d="M0 289Q95 362 192 317T390 330V364Q293 307 192 353T0 322Z" fill="#94d4e2"/>
+          <path d="M78 47Q98 4 142 23T192 59Q180 80 147 72T78 47" fill="#94d4e2"/>
+          <path d="M254 76L296 26L325 56L352 32L387 82Z" fill="#bad6b5"/>
+          <path d="M36 69V27M27 46L36 27L45 46" fill="none" stroke="#293e36" stroke-width="3"/>
+          <text x="36" y="21">N</text>
+          <text x="279" y="330">{t[1]}</text>
+          {points.map((line,i)=><g>
+            <polyline points={(i === 1 ? '151,268 212,211 ' : '151,268 ')+line.map(p=>p.join(',')).join(' ')} stroke={routes[i][1]} stroke-width="3" fill="none" stroke-dasharray="6 4"/>
+            {line.map(([x,y],j)=><g>
+              <circle cx={x} cy={y} r="17" fill={routes[i][1]}/>
+              <text x={x} y={y+5} fill="white">{routes[i][0]}{j+1}</text>
+            </g>)}
+          </g>)}
+          <circle cx="151" cy="268" r="8" fill="#2d3026"/>
+          <text x="157" y="298">{t[2]}</text>
+        </svg>
+        <figcaption>{t[0]}</figcaption>
+      </figure>
+      <nav aria-label={t[0]}>
+        {page.routes.map((r,i)=><a href={'#'+routes[i][0]} style={{color:routes[i][1]}} class="block bg-white p-3 rounded-xl my-2 font-semibold">{routes[i][0]} · {r.name}</a>)}
+      </nav>
+    </div>
+    {page.routes.map((r,i)=><section id={routes[i][0]} style={{borderColor:routes[i][1]}}>
+      <h2>{routes[i][0]} · {r.name}</h2>
+      <ol>{r.stops.map(([name,detail],j)=><li>
+        <strong>{routes[i][0]}{j+1} · {routes[i][j+2] ? <a href={`/${lang}/${routes[i][j+2]}/`}>{name}</a> : name}</strong>
+        <div>{detail}</div>
+        {i===2 && j===0 && <a href="https://maps.app.goo.gl/wbkuVTdEwp3tzwwR6">{t[8]} ↗</a>}
+      </li>)}</ol>
+      <p class="rounded-xl bg-white p-4">{r.tip}</p>
+    </section>)}
+    <section>
+      <h2>{t[3]}</h2>
+      {page.faq.map(([q,a])=><div class="mt-5"><h3 class="font-semibold">{q}</h3><div>{a}</div></div>)}
+    </section>
+    <aside class="flex flex-wrap gap-5 mt-7">
+      <a href="https://www.tourismlaos.org/central-provinces/vientiane-capital/">{t[4]}</a>
+      <a href="https://laoparks.la/wp-content/uploads/2025/09/Phou-Khao-Khouay-Prospectus-English-2025.09.03-final.pdf#page=9">{t[5]}</a>
+      <a href="https://www.tourismlaos.org/central-provinces/vientiane-province/">{t[6]}</a>
+      <a href={`/${lang}/#weather`}>{t[7]}</a>
+      <a href="https://www.gov.uk/foreign-travel-advice/laos/safety-and-security">{t[10]}</a>
+    </aside>
+  </main>
+  <Footer lang={lang} messages={messages} />
+</BaseLayout>
+<style>
+  main {line-height:1.8;overflow-wrap:anywhere;color:#2c382f}
+  text {font-size:16px;font-weight:bold;text-anchor:middle}
+  a {text-decoration:underline;text-underline-offset:3px}
+  a:focus-visible {outline:3px solid #98532b}
+  section {scroll-margin-top:6rem;border-top:3px solid;margin-top:2rem;padding-top:1rem}
+  h2 {font-size:1.45rem;font-weight:700}
+  p,li {margin-top:1rem}
+</style>
